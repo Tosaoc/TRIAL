@@ -1,0 +1,27 @@
+:root {
+  --black: #0a0a0a;
+  --silver: #c0c0c0;
+  --green: #00ff9d;
+}
+.claire{
+    margin-top: auto;
+  padding: 16px 20px;
+  border-top: 1px solid #2a2a2a;
+  text-align: center;
+  color: #8a8a8a;
+  font-size: 13px;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72));
+  color: var(--silver);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
