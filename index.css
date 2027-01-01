@@ -168,3 +168,5 @@ body {
     grid-template-columns: 1fr;
   }
 }
+#links { display: none; }
+#links.open { display: flex; }
